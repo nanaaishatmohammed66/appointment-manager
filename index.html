@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maple Health Clinic (Demo) | Appointment Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#top">Maple Health Clinic</a>
+            <nav aria-label="Main">
+                <a href="#services">Services</a>
+                <a href="#how-it-works">How it works</a>
+                <a href="#book">Book</a>
+                <a href="#hours">Hours</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <p class="demo-banner">Demo website for a portfolio project. Not a real clinic. Use made-up patient names only.</p>
+
+        <section class="hero">
+            <div class="hero-inner">
+                <h1>Care that fits your schedule</h1>
+                <p>Book a visit in a few steps, and when plans change, your slot goes back to another patient who needs it.</p>
+                <div class="hero-actions">
+                    <a class="btn" href="#book">Book an appointment</a>
+                    <a class="btn btn-light" href="#services">See our services</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="band">
+            <h2>Our services</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Family medicine</h3>
+                    <p>Check-ups, ongoing care and referrals with a family doctor or nurse practitioner.</p>
+                </article>
+                <article class="card">
+                    <h3>Virtual visits</h3>
+                    <p>Meet by phone or video for follow-ups and simple concerns, without travelling.</p>
+                </article>
+                <article class="card">
+                    <h3>Mental health support</h3>
+                    <p>Counselling appointments in person or online, with flexible times.</p>
+                </article>
+                <article class="card">
+                    <h3>Lab and imaging bookings</h3>
+                    <p>Book tests and scans, and get a reminder before your visit.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="band band-tint">
+            <h2>How it works</h2>
+            <ol class="steps">
+                <li><strong>Book.</strong> Choose a date and time that suits you.</li>
+                <li><strong>Confirm.</strong> The clinic confirms your visit, or you can cancel.</li>
+                <li><strong>Free up the slot.</strong> If you cancel, the time reopens for another patient.</li>
+            </ol>
+        </section>
+
+        <section id="book" class="band">
+            <h2>Book an appointment</h2>
+            <div class="form-container">
+                <label for="patientName">Patient name</label>
+                <input type="text" id="patientName" placeholder="Alex Sample">
+
+                <div class="row">
+                    <div>
+                        <label for="appointmentDate">Date</label>
+                        <input type="date" id="appointmentDate">
+                    </div>
+                    <div>
+                        <label for="appointmentTime">Time</label>
+                        <input type="time" id="appointmentTime">
+                    </div>
+                </div>
+
+                <button onclick="addAppointment()">Book Appointment</button>
+            </div>
+
+            <h3 class="list-heading">Upcoming Appointments</h3>
+            <div id="appointmentList"></div>
+        </section>
+
+        <section id="hours" class="band band-tint">
+            <h2>Clinic hours</h2>
+            <table>
+                <tbody>
+                    <tr><th scope="row">Monday to Friday</th><td>8:00 a.m. to 5:00 p.m.</td></tr>
+                    <tr><th scope="row">Saturday</th><td>9:00 a.m. to 1:00 p.m.</td></tr>
+                    <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact" class="band">
+            <h2>Contact us</h2>
+            <p>123 Sample Street, Anytown, ON<br>Phone: 555-0100<br>Email: hello@example.com</p>
+            <p class="emergency"><strong>In an emergency, call 911.</strong></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Maple Health Clinic is a fictional clinic created for a student portfolio project. The information on this page is placeholder content and is not medical advice.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
